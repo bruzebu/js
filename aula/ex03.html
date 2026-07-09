@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>createElemente</title>
+</head>
+<body>
+    <script>
+        var paragrafo = document.createElement("p")
+        paragrafo.textContent = "Um parágrafo feito com JS"
+        document.body.appendChild(paragrafo)
+
+        var btn = document.createElement("button")
+        btn.textContent = "Clique aqui"
+        document.body.appendChild(btn)
+
+        var imagem = document.createElement("img")
+        imagem.src = "https://upload.wikimedia.org/wikipedia/pt/7/7d/RE9_-_Leon_Render.png"
+        document.body.appendChild(imagem)
+    </script>
+</body>
+</html>
