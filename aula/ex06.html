@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>addEventListener</title>
+</head>
+<body>
+    <button id="meuBotao">Clique em mim</button>
+    <p id="info">Passe o mouse aqui</p>
+
+    <script>
+        var botao = document.getElementById("meuBotao")
+        botao.addEventListener("click", function(){
+            alert("Você clicou no botão")
+        })
+
+        var parag = document.getElementById("info")
+        parag.addEventListener("mouseover", function(){
+            parag.textContent = "Mouse em cima"
+        })
+
+        var parag = document.getElementById("info")
+        parag.addEventListener("mouseout", function(){
+            parag.textContent = "Passe o mouse aqui"
+        })
+    </script>
+</body>
+</html>

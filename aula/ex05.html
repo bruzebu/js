@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassList.add</title>
+</head>
+<style>
+    .destaque{
+        color: white;
+        background-color: pink;
+        padding: 10px;
+    }
+
+    .borda{
+        color: blueviolet;
+        border: 3px solid blueviolet;
+    }
+
+    .fundo{
+        background-color: black;
+        padding: 10px;
+    }
+
+    .realce{
+        background-color: red;
+    }
+</style>
+<body>
+    <button id="botao">Clique aqui</button>
+    <p id="mensagem">Texto simples</p>
+    <script>
+        var div = document.createElement("div")
+        div.textContent = "Olá com estilo"
+        div.classList.add("destaque")
+        document.body.appendChild(div)
+
+        var paragrafo = document.createElement("p")
+        paragrafo.textContent = "Texto com bordas e fundo"
+        paragrafo.classList.add("borda", "fundo")
+        document.body.appendChild(paragrafo)
+
+        document.getElementById("botao").addEventListener("click", function(){
+            document.getElementById("mensagem").classList.add("realce")
+        })
+    </script>
+</body>
+</html>
